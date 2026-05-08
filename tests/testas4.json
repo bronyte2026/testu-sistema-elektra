@@ -1,0 +1,190 @@
+{
+  "title": "Elektros įrangos surinkėjo testas Nr. 4 – Montavimas, jutikliai, apšvietimas ir matavimai",
+  "timeLimit": 35,
+  "questions": [
+    {
+      "question": "Fazinis laidas L1 pagal standartinį spalvinį žymėjimą yra:",
+      "options": [
+        "Mėlynas",
+        "Rudas (arba juodas)",
+        "Geltona-žalia"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Nulinis laidas (N) žymimas spalva:",
+      "options": [
+        "Geltona-žalia",
+        "Mėlyna",
+        "Ruda"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Apsauginis įžeminimo laidas (PE) žymimas:",
+      "options": [
+        "Mėlyna spalva",
+        "Geltona-žalia spalva",
+        "Ruda spalva"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Gnybtai skirti laidams:",
+      "options": [
+        "Tik suvirinti",
+        "Sujungti, atsišakoti ir pritvirtinti prie įrenginių",
+        "Tik matuoti įtampą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kištukiniai gnybtai, palyginti su varžtiniais, yra pranašesni tuo, kad:",
+      "options": [
+        "Yra pigesni",
+        "Užtikrina greitesnį montavimą",
+        "Geriau tinka storiems laidams"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Paveikslėlyje parodyti laidų spalviniai žymėjimai, kuris Fazinis laidas L3",
+      "image": "images/13.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+	"3 pav.",
+	"4 pav.",
+        "5 pav."
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Geriausias būdas nuimti izoliaciją nuo laido, norint išvengti gyslos pažeidimo, yra:",
+      "options": [
+        "Peiliu statmenai",
+        "Kombinuotomis nuėmimo replėmis arba rotaciniu peiliu",
+        "Žirklėmis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Litavimo metu būtina:",
+      "options": [
+        "Laikyti lituoklį ant laido",
+        "Dirbti gerai vėdinamoje patalpoje ir nusiplauti rankas po darbo",
+        "Naudoti bet kokį laidą maitinimui"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Indukcinis priartėjimo jutiklis reaguoja į:",
+      "options": [
+        "Šviesą",
+        "Metalą",
+        "Magnetą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Optinis priartėjimo jutiklis veikia pagal:",
+      "options": [
+        "Magnetinio lauko principą",
+        "Šviesos spindulio nutraukimo arba atspindžio principą",
+        "Talpos pokytį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "LOGO valdiklio gnybtas L1 skirtas prijungti:",
+      "options": [
+        "Nulinį laidą",
+        "Fazinį laidą",
+        "Išėjimą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduoti įvairūs jutikliai?",
+      "image": "images/14.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Šviesos srauto matavimo vienetas yra:",
+      "options": [
+        "Liuksas (lx)",
+        "Liumenas (lm)",
+        "Vatas (W)"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Apšviestumas matuojamas:",
+      "options": [
+        "Liumenais",
+        "Liuksais (lx)",
+        "Faradais"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Grindų elektrinio šildymo sistemos pagrindiniai komponentai yra:",
+      "options": [
+        "Termostatas, šildymo kilimėlis ir jutiklis",
+        "Tik šildymo kabelis",
+        "Tik termostatas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Ampermetras jungiamas į grandinę:",
+      "options": [
+        "Lygiagrečiai",
+        "Nuosekliai",
+        "Per transformatorių"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Voltmetras jungiamas į grandinę:",
+      "options": [
+        "Nuosekliai",
+        "Lygiagrečiai",
+        "Per saugiklį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Izoliacijos varža matuojama:",
+      "options": [
+        "Ommetru",
+        "Megaommetru",
+        "Liuksometru"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Prieš matuojant izoliacijos varžą, būtina:",
+      "options": [
+        "Įjungti maitinimą",
+        "Atjungti objektą nuo įtampos",
+        "Įjungti visus jungiklius"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Koks prietaisas naudojamas elektros energijos suvartojimui matuoti?",
+      "options": [
+        "Vatmetras",
+        "Elektros energijos skaitiklis",
+        "Ampermetras"
+      ],
+      "correct": [1]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "Elektros įrangos surinkėjo testas Nr. 3 – Komutaciniai aparatai, schemos ir apsauga",
+  "timeLimit": 35,
+  "questions": [
+    {
+      "question": "Saugiklis skirtas apsaugoti elektros grandinę nuo:",
+      "options": [
+        "Per mažos įtampos",
+        "Per didelės srovės ir trumpojo jungimo",
+        "Per didelės temperatūros aplinkoje"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Automatinis jungiklis, palyginti su lydžiuoju saugikliu, turi tokį privalumą:",
+      "options": [
+        "Jis pigesnis",
+        "Jį galima pakartotinai įjungti po gedimo pašalinimo",
+        "Jis veikia tik nuolatinėje srovėje"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Konduktorius (kontaktorius) yra:",
+      "options": [
+        "Apsauginis įrenginys nuo perkrovos",
+        "Elektromagnetinis įtaisas, skirtas dažniems nuotoliniams grandinės perjungimams",
+        "Srovės matavimo prietaisas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Termobimetalinė relė reaguoja į:",
+      "options": [
+        "Trumpojo jungimo srovę",
+        "Perkrovą (ilgalaikį srovės viršijimą)",
+        "Įtampos kritimą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduotas saugiklis?",
+      "image": "images/9.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduotas kontaktorius?",
+      "image": "images/10.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduota termobimetalinė relė?",
+      "image": "images/10.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Automatinio jungiklio pagrindinė funkcija yra:",
+      "options": [
+        "Tik matuoti srovę",
+        "Automatiškai nutraukti grandinę trumpojo jungimo arba perkrovos atveju",
+        "Reguliuoti įtampą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Maksimalios srovės relė skirta apsaugai nuo:",
+      "options": [
+        "Perkrovos",
+        "Trumpojo jungimo",
+        "Žemos įtampos"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "QF1 schemoje dažniausiai reiškia:",
+      "options": [
+        "Mygtuką",
+        "Automatinį jungiklį",
+        "Variklį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "KM1 schemoje paprastai reiškia:",
+      "options": [
+        "Trifazinį variklį",
+        "Kontaktorių",
+        "Voltmetrą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "SB1 ir SB2 schemoje dažniausiai yra:",
+      "options": [
+        "Automatiniai jungikliai",
+        "Paleidimo ir stabdymo mygtukai",
+        "Relės"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Neišardomieji kontaktiniai sujungimai yra tokie, kuriuos išardant:",
+      "options": [
+        "Sugadinama bent viena sujungimo detalė",
+        "Nieko nesugadinama",
+        "Reikia specialios įrangos"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Išardomieji kontaktiniai sujungimai yra:",
+      "options": [
+        "Lituoti ir suvirinti sujungimai",
+        "Varžtiniai ir spyruokliniai gnybtai",
+        "Klijuoti sujungimai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Gnybtų spalva dažnai rodo jų paskirtį. Neutraliam laidui (N) skirtas gnybtas yra:",
+      "options": [
+        "Žaliai-geltonas",
+        "Mėlynas",
+        "Rudas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Įžeminimo (PE) gnybtas paprastai yra:",
+      "options": [
+        "Mėlynas",
+        "Žaliai-geltonas",
+        "Pilkas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Koks yra pagrindinis aliuminio laidų trūkumas, palyginti su variniais?",
+      "options": [
+        "Blogesnis laidumas ir oksidacijos polinkis",
+        "Didelis svoris",
+        "Brangumas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Sunorminti laidų skerspjūviai (nuo mažiausio iki didesnio) prasideda nuo:",
+      "options": [
+        "0,5 mm²; 0,75 mm²; 1 mm²",
+        "1 mm²; 1,5 mm²; 2,5 mm²",
+        "2,5 mm²; 4 mm²; 6 mm²"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Paveikslėlyje parodyti įvairūs suveržiamųjų gnybtų tipai. Kuris tipas su galvute ir su poveržle",
+      "image": "images/12.png",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [2]
+    }
+  ]
+}

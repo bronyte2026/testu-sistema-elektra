@@ -1,0 +1,756 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+  color: #e2e8f0;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Bendras konteineris */
+.container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* === TESTŲ SĄRAŠAS === */
+#test-list-screen {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.welcome-box {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.welcome-box h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #60a5fa, #a5b4fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+.welcome-box p {
+  font-size: 1.25rem;
+  color: #94a3b8;
+}
+
+/* Testo kortelės - modernios */
+.test-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.1);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.test-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #60a5fa;
+  box-shadow: 0 20px 40px rgba(96, 165, 250, 0.25);
+}
+
+.test-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+  color: #f1f5f9;
+}
+
+.test-card p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 1.05rem;
+}
+
+/* === TESTO EKRANAS === */
+#test-screen {
+  display: flex;
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 320px;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(16px);
+  padding: 30px 20px;
+  border-right: 1px solid rgba(148, 163, 184, 0.2);
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  color: #e0f2fe;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.4rem;
+}
+
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
+  gap: 12px;
+}
+
+.question-btn {
+  aspect-ratio: 1 / 1;
+  border: 2px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.question-btn:hover {
+  background: rgba(96, 165, 250, 0.2);
+  border-color: #60a5fa;
+}
+
+.question-btn.current {
+  background: #2563eb;
+  color: white;
+  border-color: #1e40af;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+  z-index: 2; /* jei reikia */
+}
+
+.question-btn.answered:not(.current) {
+  background: #16a34a;
+  color: white;
+  border-color: #15803d;
+}
+/* Pagrindinė dalis */
+.main-content {
+  flex: 1;
+  padding: 40px 50px;
+  overflow-y: auto;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.top-bar h2 {
+  font-size: 2.4rem;
+  margin: 0;
+  background: linear-gradient(90deg, #bae6fd, #c4d0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#timer {
+  background: rgba(239, 68, 68, 0.9);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 1.35rem;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+}
+
+/* Progress */
+.progress {
+  height: 10px;
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 35px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #60a5fa, #a5b4fc);
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* Klausimo kortelė */
+.question-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 28px;
+  padding: 45px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.question-card h3 {
+  font-size: 1.85rem;
+  line-height: 1.4;
+  margin-bottom: 35px;
+  color: #f8fafc;
+}
+
+/* Atsakymai */
+.option, .option-label {
+  width: 100%;
+  text-align: left;
+  padding: 22px 26px;
+  margin: 14px 0;
+  font-size: 1.15rem;
+  border-radius: 20px;
+  border: 2px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.option:hover, .option-label:hover {
+  border-color: #60a5fa;
+  background: rgba(96, 165, 250, 0.15);
+  transform: translateX(6px);
+}
+
+.option.selected, .option-label.selected {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.25);
+}
+
+/* Navigacija */
+.nav-buttons {
+  margin-top: 40px;
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.finish-early-container {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.finish-early-btn {
+  background: linear-gradient(90deg, #ef4444, #f87171);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.4);
+  transition: all 0.3s ease;
+}
+
+.finish-early-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(239, 68, 68, 0.5);
+}
+
+/* Rezultatai */
+.result-card {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 70px 50px;
+  border-radius: 32px;
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.result-card h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+/* Detalūs rezultatai */
+.result-item {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(148,163,184,0.2);
+}
+
+.result-item.correct { border-left: 6px solid #22c55e; }
+.result-item.incorrect { border-left: 6px solid #ef4444; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  #test-screen {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid rgba(148,163,184,0.2);
+    max-height: 280px;
+  }
+  .main-content {
+    padding: 25px;
+  }
+  .question-card {
+    padding: 30px;
+  }
+}
+/* ====================== MODERNI NAVIGACIJA ====================== */
+
+.nav-buttons {
+  margin-top: 45px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.nav-buttons button {
+  padding: 18px 32px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex: 1;
+  min-width: 160px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.nav-buttons .secondary-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  border: 2px solid rgba(148, 163, 184, 0.4);
+}
+
+.nav-buttons .secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}
+
+.nav-buttons .primary-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+}
+
+.nav-buttons .primary-btn:hover {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.4);
+}
+
+/* Baigti testą mygtukas apačioje */
+.finish-early-container {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.finish-early-btn {
+  background: linear-gradient(90deg, #ef4444, #f87171);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.18rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.35);
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 340px;
+}
+
+.finish-early-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(239, 68, 68, 0.5);
+}
+
+.finish-early-btn:active {
+  transform: scale(0.97);
+}
+
+/* Gražūs mygtukai rezultatų puslapyje */
+.result-main-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 15px 10px;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+}
+
+.result-main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.5);
+}
+
+.result-secondary-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  padding: 18px 40px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: 2px solid rgba(148, 163, 184, 0.5);
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 15px 10px;
+  transition: all 0.3s ease;
+}
+
+.result-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}
+
+.result-buttons {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.result-main-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 15px 10px;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+}
+
+.result-main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.5);
+}
+
+.result-secondary-btn {
+  background: rgba(255,255,255,0.1);
+  color: #e2e8f0;
+  padding: 18px 40px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: 2px solid rgba(148,163,184,0.5);
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 15px 10px;
+}
+
+.result-secondary-btn:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: #94a3b8;
+}
+
+.result-buttons {
+  margin-top: 40px;
+  text-align: center;
+}
+/* Gražūs mygtukai rezultatų puslapyje */
+.result-buttons {
+  margin-top: 50px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.result-main-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.18rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+  min-width: 220px;
+}
+
+.result-main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.5);
+}
+
+.result-secondary-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  padding: 18px 40px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: 2px solid rgba(148, 163, 184, 0.5);
+  border-radius: 20px;
+  cursor: pointer;
+  min-width: 220px;
+  transition: all 0.3s ease;
+}
+
+.result-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}
+/* Gražūs mygtukai rezultatų puslapyje */
+.result-buttons {
+  margin-top: 50px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+
+.result-main-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+  min-width: 240px;
+}
+
+.result-main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.5);
+}
+
+.result-secondary-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  padding: 18px 40px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: 2px solid rgba(148, 163, 184, 0.6);
+  border-radius: 20px;
+  cursor: pointer;
+  min-width: 240px;
+  transition: all 0.3s ease;
+}
+
+.result-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}
+/* Aiški ir graži klaidų peržiūra */
+.option-row {
+  padding: 16px 22px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  border: 2px solid rgba(148, 163, 184, 0.3);
+  display: flex;
+  align-items: center;
+  font-size: 1.12rem;
+  background: rgba(255,255,255,0.03);
+}
+
+.option-row.correct-option {
+  border-color: #4ade80;
+  background: rgba(74, 222, 128, 0.12);
+}
+
+.option-row.wrong-option {
+  border-color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}
+
+.option-letter {
+  font-weight: 700;
+  min-width: 32px;
+  color: #94a3b8;
+}
+
+.option-text {
+  flex: 1;
+}
+
+.correct-mark {
+  color: #4ade80;
+  font-weight: 700;
+  margin-left: auto;
+}
+
+.user-mark {
+  color: #f87171;
+  font-weight: 700;
+  margin-left: auto;
+}
+
+/* Gražūs mygtukai rezultatų puslapyje */
+.result-buttons {
+  margin-top: 50px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+
+.result-main-btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 18px 42px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+  min-width: 240px;
+}
+
+.result-main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.5);
+}
+
+.result-secondary-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  padding: 18px 42px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: 2px solid rgba(148, 163, 184, 0.6);
+  border-radius: 20px;
+  cursor: pointer;
+  min-width: 240px;
+  transition: all 0.3s ease;
+}
+
+.result-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}
+/* style.css — pakeisk arba pridėk */
+.option-label {
+  display: block;                    /* arba flex su geresniu išdėstymu */
+  padding: 18px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.option-label:hover {
+  border-color: #3b82f6;
+  background: #f0f9ff;
+}
+
+.option-label.selected {
+  border-color: #2563eb;
+  background: #dbeafe;
+}
+
+.option-label input[type="checkbox"] {
+  margin-right: 16px;
+  width: 24px;
+  height: 24px;
+  accent-color: #2563eb;
+  flex-shrink: 0;
+}
+
+/* Jei nori išlaikyti flex, tada taip: */
+.option-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+}
+
+/* ====================== MULTI-SELECT (CHECKBOX) KLAUSIMAI ====================== */
+
+.option-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  margin: 12px 0;
+  background: rgba(255,255,255,0.06);
+  border: 2px solid rgba(148, 163, 184, 0.3);
+  border-radius: 20px;
+  color: #e2e8f0;
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.option-label:hover {
+  border-color: #60a5fa;
+  background: rgba(96, 165, 250, 0.15);
+}
+
+.option-label.selected,
+.option-label input[type="checkbox"]:checked + * {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.25);
+}
+
+.option-label input[type="checkbox"] {
+  width: 28px;
+  height: 28px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Paprasti mygtukiniai variantai (single choice) */
+.option {
+  width: 100%;
+  text-align: left;
+  padding: 22px 26px;
+  margin: 14px 0;
+  font-size: 1.15rem;
+  border-radius: 20px;
+  border: 2px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.option:hover {
+  border-color: #60a5fa;
+  background: rgba(96, 165, 250, 0.15);
+}
+
+.option.selected {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.25);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #0f172a !important;
+  color: #e2e8f0;
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siuvimo operatoriaus testai</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ===== TOP TOOLBAR ===== */
+    .top-toolbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      gap: 10px;
+      padding: 10px 15px;
+      z-index: 9999;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148,163,184,0.2);
+    }
+
+    .admin-btn {
+      background: #2c3e50;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .admin-btn:hover {
+      background: #1a242f;
+      transform: translateY(-2px);
+    }
+
+    body {
+      margin: 0;
+    }
+
+    /* push content below toolbar */
+    .container {
+      padding-top: 70px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP TOOLBAR -->
+  <div class="top-toolbar">
+    <a href="admin.html" class="admin-btn">Admin</a>
+    <button class="admin-btn" onclick="hardRefresh()">Atnaujinti</button>
+  </div>
+
+  <div class="container">
+
+    <!-- Testų pasirinkimas -->
+    <div id="test-list-screen">
+      <div class="welcome-box">
+        <h1>Elektros įrangos surinkėjo kvalifikacijos testai</h1>
+        <p>Pasirink testą ir pradėk spręsti.</p>
+      </div>
+      <div id="testList"></div>
+    </div>
+
+    <!-- Testo ekranas -->
+    <div id="test-screen" style="display:none;">
+
+      <aside class="sidebar">
+        <h3>Klausimai</h3>
+        <div id="questionGrid" class="question-grid"></div>
+      </aside>
+
+      <main class="main-content">
+
+        <div class="top-bar">
+          <div>
+            <h2 id="testTitle">Testas</h2>
+            <p class="subtitle">Spręsk klausimus paeiliui arba pasirink numerį kairėje</p>
+          </div>
+          <div id="timer">00:00</div>
+        </div>
+
+        <div class="progress">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div id="questionContainer"></div>
+
+        <div class="nav-buttons">
+          <button class="secondary-btn" onclick="prevQuestion()">← Atgal</button>
+          <button class="primary-btn" onclick="nextQuestion()">Toliau →</button>
+        </div>
+
+        <div class="finish-early-container">
+          <button class="finish-early-btn" onclick="finishTestEarly()">
+            Baigti testą dabar
+          </button>
+        </div>
+
+      </main>
+    </div>
+
+    <div id="result-screen" style="display:none;">
+      <div class="result-card">
+        <h2>Testas baigtas</h2>
+        <p id="resultText"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function hardRefresh(){
+      const base = window.location.pathname;
+      window.location.href = base + '?r=' + Date.now();
+    }
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

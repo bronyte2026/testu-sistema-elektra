@@ -1,0 +1,245 @@
+{
+  "title": "Elektros įrangos surinkėjo testas Nr. 2 – Elektrotechninės medžiagos ir elektronikos pagrindai",
+  "timeLimit": 35,
+  "questions": [
+    {
+      "question": "Medžiagos, kurios gerai praleidžia elektros srovę, vadinamos:",
+      "options": [
+        "Dielektrikais",
+        "Laidininkais",
+        "Puslaidininkiais"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Puslaidininkiais vadinamos medžiagos, kurios pagal laidumą užima tarpinę padėtį tarp:",
+      "options": [
+        "Laidininkų ir izoliatorių",
+        "Metalo ir plastiko",
+        "Varžio ir aliuminio"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Varis (Cu) elektrotechnikoje vertinamas dėl:",
+      "options": [
+        "Mažos kainos ir didelio svorio",
+        "Gero laidumo, plastiškumo ir atsparumo korozijai",
+        "Didelio kietumo ir magnetinių savybių"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Aliuminis, palyginti su variu, turi šį trūkumą:",
+      "options": [
+        "Blogesnį laidumą ir oksidacijos polinkį",
+        "Didesnę kainą",
+        "Mažesnį svorį"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Žalvaris yra lydinys, sudarytas daugiausia iš:",
+      "options": [
+        "Varžio ir alavo",
+        "Varžio ir cinko",
+        "Varžio ir nikelio"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Bronza yra vario lydinys su:",
+      "options": [
+        "Cinku",
+        "Įvairiais elementais, išskyrus cinką ir nikelį",
+        "Tik aliuminiu"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Rezistorius elektros grandinėje skirtas:",
+      "options": [
+        "Srovei kaupti",
+        "Srovei riboti",
+        "Įtampai didinti"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kondensatorius yra elektros grandinės elementas, galintis:",
+      "options": [
+        "Riboti srovę",
+        "Kaupti elektros energiją",
+        "Keisti srovės kryptį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Elektrinės talpos matavimo vienetas yra:",
+      "options": [
+        "Omas (Ω)",
+        "Faradas (F)",
+        "Amperas (A)"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Diodas yra elektroninis įtaisas, kuris praleidžia srovę:",
+      "options": [
+        "Abiem kryptimis",
+        "Tik viena kryptimi",
+        "Tik esant aukštai įtampai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Diodo kontaktai vadinami:",
+      "options": [
+        "Baze ir emiteriu",
+        "Anodu ir katodu",
+        "Kolektoriumi ir emitieriumi"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Lygintuvai skirti:",
+      "options": [
+        "Kintamąją srovę paversti nuolatine",
+        "Nuolatinę srovę paversti kintamąja",
+        "Įtampai didinti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Tranzistoriai pagal zonų išsidėstymą skirstomi į:",
+      "options": [
+        "p-n-p ir n-p-n tipo",
+        "a-b-c ir x-y-z tipo",
+        "tik n-p-n tipo"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Termorezistoriai yra šilumai jautrūs elementai. Kylant temperatūrai jų varža:",
+      "options": [
+        "Didėja",
+        "Mažėja",
+        "Nesikeičia"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduotas rezistorius?",
+      "image": "images/4.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduotas kondensatorius?",
+      "image": "images/4.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduotas puslaidininkinis diodas?",
+      "image": "images/4.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kaip žymimas n-p-n tipo tranzistorius schemoje?",
+      "image": "images/7.png",
+      "options": [
+        "Rodyklė į vidų",
+        "Rodyklė į išorę",
+        "Be rodyklės"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Rezistoriaus spalvinis kodas BR BK BR GD reiškia varžą:",
+      "image": "images/8.png",
+      "options": [
+        "220 Ω ±5%",
+        "100 Ω ±5%",
+        "1 kΩ ±5%"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Diodo tikrinimas ommetru: geras diodas tiesiogine kryptimi turėtų rodyti:",
+      "options": [
+        "Labai didelę varžą",
+        "Artimą nuliui varžą",
+        "Begalinę varžą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kas yra saugiklis?",
+      "options": [
+        "Įtaisas, skirtas grandinę įjungti/išjungti",
+        "Prietaisas, apsaugantis grandinę nuo per didelės srovės ir trumpojo jungimo",
+        "Įtaisas įtampai reguliuoti"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Automatinis jungiklis atlieka saugiklio funkciją, tačiau jį galima:",
+      "options": [
+        "Tik vieną kartą naudoti",
+        "Pakartotinai įjungti po gedimo pašalinimo",
+        "Naudoti tik nuolatinėje srovėje"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Konduktorius (kontaktorius) skirtas:",
+      "options": [
+        "Grandinei saugoti nuo perkrovos",
+        "Dažniems nuotoliniams grandinės perjungimams",
+        "Srovei matuoti"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Termobimetalinė relė reaguoja į:",
+      "options": [
+        "Įtampos kritimą",
+        "Perkrovą (per didelę srovę)",
+        "Trumpojo jungimo srovę"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Koks yra pagrindinis skirtumas tarp neišardomųjų ir išardomųjų kontaktinių sujungimų?",
+      "options": [
+        "Nei išardomieji sujungimai yra pigesni",
+        "Išardomieji sujungimai leidžia išardyti nesugadinant detalių",
+        "Nei išardomieji naudojami tik lauko sąlygomis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Gnybtų korpusų spalva dažnai nurodo jų paskirtį. Įžeminimo gnybtai yra:",
+      "options": [
+        "Mėlyni",
+        "Žaliai-geltoni",
+        "Rudi"
+      ],
+      "correct": [1]
+    }
+  ]
+}

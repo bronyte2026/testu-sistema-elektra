@@ -1,0 +1,1081 @@
+[
+    {
+        "title": "Elektros įrangos surinkėjo testas Nr. 1 – Elektrotechnikos pagrindai ir grandinės",
+        "timeLimit": 35,
+        "file": "testas1.json",
+        "questions": [
+            {
+                "question": "Elektros srove vadinamas:",
+                "options": [
+                    "Chaotiškas elektringųjų dalelių judėjimas",
+                    "Kryptingas laisvųjų elektringųjų dalelių judėjimas",
+                    "Tik elektronų judėjimas laidininke"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Elektros srovė gali tekėti tik:",
+                "options": [
+                    "Atvira grandine",
+                    "Uždara grandine",
+                    "Bet kokia grandine"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Jeigu srovės kryptis ir stipris per tam tikrą laiką nesikeičia, tai yra:",
+                "options": [
+                    "Kintamoji srovė",
+                    "Nuolatinė srovė",
+                    "Pulsuojanti srovė"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Srovės stiprio matavimo vienetas yra:",
+                "options": [
+                    "Voltas (V)",
+                    "Amperas (A)",
+                    "Omas (Ω)"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Elementariąją elektrinę grandinę sudaro:",
+                "options": [
+                    "Tik energijos šaltinis ir imtuvas",
+                    "Elektros energijos šaltinis, imtuvas ir juos jungiantys laidai",
+                    "Tik laidai ir jungiklis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Fizikinis dydis, apibūdinantis laidininko pasipriešinimą elektros srovės tekėjimui, vadinamas:",
+                "options": [
+                    "Elektriniu laidumu",
+                    "Elektrine varža",
+                    "Talpa"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Omo dėsnis grandinės daliai rašomas taip:",
+                "options": [
+                    "U = I \/ R",
+                    "I = U \/ R",
+                    "R = U × I"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Laido varža priklauso nuo:",
+                "options": [
+                    "Tik laido ilgio",
+                    "Laido skerspjūvio, medžiagos ir ilgio",
+                    "Tik medžiagos, iš kurios pagamintas laidas"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kai laidas įšyla, jo varža:",
+                "options": [
+                    "Mažėja",
+                    "Didėja",
+                    "Nesikeičia"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Nuosekliuoju jungimu vadinamas toks jungimas, kai grandinės elementai jungiami:",
+                "options": [
+                    "Vienu metu prie tų pačių taškų",
+                    "Paeiliui, vienas po kito",
+                    "Tik per saugiklius"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Lygiagrečiuoju jungimu vadinamas toks jungimas, kai:",
+                "options": [
+                    "Visi elementai jungiami paeiliui",
+                    "Visų laidininkų vieni galai sujungti viename taške, kiti – kitame",
+                    "Naudojami tik vieno tipo laidai"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Dažniausiai visi imtuvai buitiniuose tinkluose jungiami:",
+                "options": [
+                    "Nuosekliai",
+                    "Lygiagrečiai",
+                    "Mišriai"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Energijos tvermės dėsnis teigia, kad energija:",
+                "options": [
+                    "Gali būti sukurta",
+                    "Gali būti sunaikinta",
+                    "Negali būti nei sukurta, nei prarasta, ji tik virsta iš vienos rūšies į kitą"
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Koks yra nuosekliai sujungtų imtuvų ekvivalentinės varžos apskaičiavimo būdas?",
+                "options": [
+                    "Re = R1 × R2 × ... × Rn",
+                    "Re = R1 + R2 + ... + Rn",
+                    "1\/Re = 1\/R1 + 1\/R2 + ... + 1\/Rn"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Nuosekliai sujungtoje grandinėje įtampa pasiskirsto:",
+                "options": [
+                    "Vienodai tarp visų imtuvų",
+                    "Proporcingai jų elektrinei varžai",
+                    "Atvirkščiai proporcingai varžai"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduota elektros grandinė su 30 Ω rezistoriumi?",
+                "image": "images\/0.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Apskaičiuokite šaltinio įtampą, jei per 30 Ω rezistorių teka 0,80 A srovė (pagal Omo dėsnį):",
+                "image": "images\/2.png",
+                "options": [
+                    "12 V",
+                    "24 V",
+                    "30 V"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kaip pakis srovė grandinėje, jei 30 Ω rezistorių pakeisime 420 Ω rezistoriumi?",
+                "image": "images\/1.png",
+                "options": [
+                    "Srovė padidės",
+                    "Srovė sumažės",
+                    "Srovė nepasikeis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Remdamiesi pav. pateikta grandine (R1=20 Ω, R2=50 Ω, R3=100 Ω, U=10 V) Re=R1+R2+R3=20+50+100=170 Ω, nustatykite srovės stiprį grandinėje:",
+                "image": "images\/3.png",
+                "options": [
+                    "0,059 A",
+                    "0,170 A",
+                    "0,588 A"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Kaip atpažinti nuosekliai sujungtus grandinės elementus?",
+                "options": [
+                    "Grandinė turi daug atšakų",
+                    "Elementai jungiami paeiliui, vienas po kito, grandinė neturi atšakų",
+                    "Visi elementai jungiami prie vieno taško"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "12 V nuolatinė įtampa prijungta prie rezistoriaus, teka 0,2 A srovė. Kokia rezistoriaus varža?",
+                "options": [
+                    "2,4 Ω",
+                    "60 Ω",
+                    "6 Ω"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Jeigu įtampą padidiname 2 kartus ir varžą sumažiname 2 kartus, srovės stipris padidėja:",
+                "options": [
+                    "2 kartus",
+                    "4 kartus",
+                    "Nepakinta"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kaip jungiamas ampermetras į grandinę?",
+                "options": [
+                    "Lygiagrečiai apkrovai",
+                    "Nuosekliai su apkrova",
+                    "Nesvarbu kaip"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kaip jungiamas voltmetras į grandinę?",
+                "options": [
+                    "Nuosekliai",
+                    "Lygiagrečiai",
+                    "Per rezistorių"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Varžai matuoti grandinėje maitinimas turi būti:",
+                "options": [
+                    "Įjungtas",
+                    "Atjungtas",
+                    "Nesvarbu"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Žemos įtampos elektros įrenginiai nuo trumpojo jungimo ir perkrovos dažniausiai apsaugomi:",
+                "options": [
+                    "Tirpiaisiais saugikliais",
+                    "Automatiniais jungikliais",
+                    "Tik relėmis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Pagrindinis parametras, lemiantis laido gyslos skerspjūvio pasirinkimą yra:",
+                "options": [
+                    "Laido kaina",
+                    "Leistinoji srovė",
+                    "Laido ilgis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Apsauginio įžeminimo laidininkai (PE) žymimi spalva:",
+                "options": [
+                    "Mėlyna",
+                    "Ruda",
+                    "Geltona-žalia"
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Izoliacijos varža matuojama prietaisu:",
+                "options": [
+                    "Ampermetru",
+                    "Megaommetru",
+                    "Voltmetru"
+                ],
+                "correct": [
+                    1
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Elektros įrangos surinkėjo testas Nr. 2 – Elektrotechninės medžiagos ir elektronikos pagrindai",
+        "timeLimit": 35,
+        "file": "testas2.json",
+        "questions": [
+            {
+                "question": "Medžiagos, kurios gerai praleidžia elektros srovę, vadinamos:",
+                "options": [
+                    "Dielektrikais",
+                    "Laidininkais",
+                    "Puslaidininkiais"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Puslaidininkiais vadinamos medžiagos, kurios pagal laidumą užima tarpinę padėtį tarp:",
+                "options": [
+                    "Laidininkų ir izoliatorių",
+                    "Metalo ir plastiko",
+                    "Varžio ir aliuminio"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Varis (Cu) elektrotechnikoje vertinamas dėl:",
+                "options": [
+                    "Mažos kainos ir didelio svorio",
+                    "Gero laidumo, plastiškumo ir atsparumo korozijai",
+                    "Didelio kietumo ir magnetinių savybių"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Aliuminis, palyginti su variu, turi šį trūkumą:",
+                "options": [
+                    "Blogesnį laidumą ir oksidacijos polinkį",
+                    "Didesnę kainą",
+                    "Mažesnį svorį"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Žalvaris yra lydinys, sudarytas daugiausia iš:",
+                "options": [
+                    "Varžio ir alavo",
+                    "Varžio ir cinko",
+                    "Varžio ir nikelio"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Bronza yra vario lydinys su:",
+                "options": [
+                    "Cinku",
+                    "Įvairiais elementais, išskyrus cinką ir nikelį",
+                    "Tik aliuminiu"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Rezistorius elektros grandinėje skirtas:",
+                "options": [
+                    "Srovei kaupti",
+                    "Srovei riboti",
+                    "Įtampai didinti"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kondensatorius yra elektros grandinės elementas, galintis:",
+                "options": [
+                    "Riboti srovę",
+                    "Kaupti elektros energiją",
+                    "Keisti srovės kryptį"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Elektrinės talpos matavimo vienetas yra:",
+                "options": [
+                    "Omas (Ω)",
+                    "Faradas (F)",
+                    "Amperas (A)"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Diodas yra elektroninis įtaisas, kuris praleidžia srovę:",
+                "options": [
+                    "Abiem kryptimis",
+                    "Tik viena kryptimi",
+                    "Tik esant aukštai įtampai"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Diodo kontaktai vadinami:",
+                "options": [
+                    "Baze ir emiteriu",
+                    "Anodu ir katodu",
+                    "Kolektoriumi ir emitieriumi"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Lygintuvai skirti:",
+                "options": [
+                    "Kintamąją srovę paversti nuolatine",
+                    "Nuolatinę srovę paversti kintamąja",
+                    "Įtampai didinti"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Tranzistoriai pagal zonų išsidėstymą skirstomi į:",
+                "options": [
+                    "p-n-p ir n-p-n tipo",
+                    "a-b-c ir x-y-z tipo",
+                    "tik n-p-n tipo"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Termorezistoriai yra šilumai jautrūs elementai. Kylant temperatūrai jų varža:",
+                "options": [
+                    "Didėja",
+                    "Mažėja",
+                    "Nesikeičia"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduotas rezistorius?",
+                "image": "images\/4.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduotas kondensatorius?",
+                "image": "images\/4.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduotas puslaidininkinis diodas?",
+                "image": "images\/4.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Kaip žymimas n-p-n tipo tranzistorius schemoje?",
+                "image": "images\/7.png",
+                "options": [
+                    "Rodyklė į vidų",
+                    "Rodyklė į išorę",
+                    "Be rodyklės"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Rezistoriaus spalvinis kodas BR BK BR GD reiškia varžą:",
+                "image": "images\/8.png",
+                "options": [
+                    "220 Ω ±5%",
+                    "100 Ω ±5%",
+                    "1 kΩ ±5%"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Diodo tikrinimas ommetru: geras diodas tiesiogine kryptimi turėtų rodyti:",
+                "options": [
+                    "Labai didelę varžą",
+                    "Artimą nuliui varžą",
+                    "Begalinę varžą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kas yra saugiklis?",
+                "options": [
+                    "Įtaisas, skirtas grandinę įjungti\/išjungti",
+                    "Prietaisas, apsaugantis grandinę nuo per didelės srovės ir trumpojo jungimo",
+                    "Įtaisas įtampai reguliuoti"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Automatinis jungiklis atlieka saugiklio funkciją, tačiau jį galima:",
+                "options": [
+                    "Tik vieną kartą naudoti",
+                    "Pakartotinai įjungti po gedimo pašalinimo",
+                    "Naudoti tik nuolatinėje srovėje"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Konduktorius (kontaktorius) skirtas:",
+                "options": [
+                    "Grandinei saugoti nuo perkrovos",
+                    "Dažniems nuotoliniams grandinės perjungimams",
+                    "Srovei matuoti"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Termobimetalinė relė reaguoja į:",
+                "options": [
+                    "Įtampos kritimą",
+                    "Perkrovą (per didelę srovę)",
+                    "Trumpojo jungimo srovę"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Koks yra pagrindinis skirtumas tarp neišardomųjų ir išardomųjų kontaktinių sujungimų?",
+                "options": [
+                    "Nei išardomieji sujungimai yra pigesni",
+                    "Išardomieji sujungimai leidžia išardyti nesugadinant detalių",
+                    "Nei išardomieji naudojami tik lauko sąlygomis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Gnybtų korpusų spalva dažnai nurodo jų paskirtį. Įžeminimo gnybtai yra:",
+                "options": [
+                    "Mėlyni",
+                    "Žaliai-geltoni",
+                    "Rudi"
+                ],
+                "correct": [
+                    1
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Elektros įrangos surinkėjo testas Nr. 3 – Komutaciniai aparatai, schemos ir apsauga",
+        "timeLimit": 35,
+        "file": "testas3.json",
+        "questions": [
+            {
+                "question": "Saugiklis skirtas apsaugoti elektros grandinę nuo:",
+                "options": [
+                    "Per mažos įtampos",
+                    "Per didelės srovės ir trumpojo jungimo",
+                    "Per didelės temperatūros aplinkoje"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Automatinis jungiklis, palyginti su lydžiuoju saugikliu, turi tokį privalumą:",
+                "options": [
+                    "Jis pigesnis",
+                    "Jį galima pakartotinai įjungti po gedimo pašalinimo",
+                    "Jis veikia tik nuolatinėje srovėje"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Konduktorius (kontaktorius) yra:",
+                "options": [
+                    "Apsauginis įrenginys nuo perkrovos",
+                    "Elektromagnetinis įtaisas, skirtas dažniems nuotoliniams grandinės perjungimams",
+                    "Srovės matavimo prietaisas"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Termobimetalinė relė reaguoja į:",
+                "options": [
+                    "Trumpojo jungimo srovę",
+                    "Perkrovą (ilgalaikį srovės viršijimą)",
+                    "Įtampos kritimą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduotas saugiklis?",
+                "image": "images\/9.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduotas kontaktorius?",
+                "image": "images\/10.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduota termobimetalinė relė?",
+                "image": "images\/10.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Automatinio jungiklio pagrindinė funkcija yra:",
+                "options": [
+                    "Tik matuoti srovę",
+                    "Automatiškai nutraukti grandinę trumpojo jungimo arba perkrovos atveju",
+                    "Reguliuoti įtampą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Maksimalios srovės relė skirta apsaugai nuo:",
+                "options": [
+                    "Perkrovos",
+                    "Trumpojo jungimo",
+                    "Žemos įtampos"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "QF1 schemoje dažniausiai reiškia:",
+                "options": [
+                    "Mygtuką",
+                    "Automatinį jungiklį",
+                    "Variklį"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "KM1 schemoje paprastai reiškia:",
+                "options": [
+                    "Trifazinį variklį",
+                    "Kontaktorių",
+                    "Voltmetrą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "SB1 ir SB2 schemoje dažniausiai yra:",
+                "options": [
+                    "Automatiniai jungikliai",
+                    "Paleidimo ir stabdymo mygtukai",
+                    "Relės"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Neišardomieji kontaktiniai sujungimai yra tokie, kuriuos išardant:",
+                "options": [
+                    "Sugadinama bent viena sujungimo detalė",
+                    "Nieko nesugadinama",
+                    "Reikia specialios įrangos"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Išardomieji kontaktiniai sujungimai yra:",
+                "options": [
+                    "Lituoti ir suvirinti sujungimai",
+                    "Varžtiniai ir spyruokliniai gnybtai",
+                    "Klijuoti sujungimai"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Gnybtų spalva dažnai rodo jų paskirtį. Neutraliam laidui (N) skirtas gnybtas yra:",
+                "options": [
+                    "Žaliai-geltonas",
+                    "Mėlynas",
+                    "Rudas"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Įžeminimo (PE) gnybtas paprastai yra:",
+                "options": [
+                    "Mėlynas",
+                    "Žaliai-geltonas",
+                    "Pilkas"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Koks yra pagrindinis aliuminio laidų trūkumas, palyginti su variniais?",
+                "options": [
+                    "Blogesnis laidumas ir oksidacijos polinkis",
+                    "Didelis svoris",
+                    "Brangumas"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Sunorminti laidų skerspjūviai (nuo mažiausio iki didesnio) prasideda nuo:",
+                "options": [
+                    "0,5 mm²; 0,75 mm²; 1 mm²",
+                    "1 mm²; 1,5 mm²; 2,5 mm²",
+                    "2,5 mm²; 4 mm²; 6 mm²"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Paveikslėlyje parodyti įvairūs suveržiamųjų gnybtų tipai. Kuris tipas su galvute ir su poveržle",
+                "image": "images\/12.png",
+                "options": [
+                    "A",
+                    "B",
+                    "C"
+                ],
+                "correct": [
+                    2
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Elektros įrangos surinkėjo testas Nr. 4 – Montavimas, jutikliai, apšvietimas ir matavimai",
+        "timeLimit": 35,
+        "file": "testas4.json",
+        "questions": [
+            {
+                "question": "Fazinis laidas L1 pagal standartinį spalvinį žymėjimą yra:",
+                "options": [
+                    "Mėlynas",
+                    "Rudas (arba juodas)",
+                    "Geltona-žalia"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Nulinis laidas (N) žymimas spalva:",
+                "options": [
+                    "Geltona-žalia",
+                    "Mėlyna",
+                    "Ruda"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Apsauginis įžeminimo laidas (PE) žymimas:",
+                "options": [
+                    "Mėlyna spalva",
+                    "Geltona-žalia spalva",
+                    "Ruda spalva"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Gnybtai skirti laidams:",
+                "options": [
+                    "Tik suvirinti",
+                    "Sujungti, atsišakoti ir pritvirtinti prie įrenginių",
+                    "Tik matuoti įtampą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kištukiniai gnybtai, palyginti su varžtiniais, yra pranašesni tuo, kad:",
+                "options": [
+                    "Yra pigesni",
+                    "Užtikrina greitesnį montavimą",
+                    "Geriau tinka storiems laidams"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Paveikslėlyje parodyti laidų spalviniai žymėjimai, kuris Fazinis laidas L3",
+                "image": "images\/13.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav.",
+                    "4 pav.",
+                    "5 pav."
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Geriausias būdas nuimti izoliaciją nuo laido, norint išvengti gyslos pažeidimo, yra:",
+                "options": [
+                    "Peiliu statmenai",
+                    "Kombinuotomis nuėmimo replėmis arba rotaciniu peiliu",
+                    "Žirklėmis"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Litavimo metu būtina:",
+                "options": [
+                    "Laikyti lituoklį ant laido",
+                    "Dirbti gerai vėdinamoje patalpoje ir nusiplauti rankas po darbo",
+                    "Naudoti bet kokį laidą maitinimui"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Indukcinis priartėjimo jutiklis reaguoja į:",
+                "options": [
+                    "Šviesą",
+                    "Metalą",
+                    "Magnetą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Optinis priartėjimo jutiklis veikia pagal:",
+                "options": [
+                    "Magnetinio lauko principą",
+                    "Šviesos spindulio nutraukimo arba atspindžio principą",
+                    "Talpos pokytį"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "LOGO valdiklio gnybtas L1 skirtas prijungti:",
+                "options": [
+                    "Nulinį laidą",
+                    "Fazinį laidą",
+                    "Išėjimą"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Kuriame paveikslėlyje pavaizduoti įvairūs jutikliai?",
+                "image": "images\/14.png",
+                "options": [
+                    "1 pav.",
+                    "2 pav.",
+                    "3 pav."
+                ],
+                "correct": [
+                    2
+                ]
+            },
+            {
+                "question": "Šviesos srauto matavimo vienetas yra:",
+                "options": [
+                    "Liuksas (lx)",
+                    "Liumenas (lm)",
+                    "Vatas (W)"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Apšviestumas matuojamas:",
+                "options": [
+                    "Liumenais",
+                    "Liuksais (lx)",
+                    "Faradais"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Grindų elektrinio šildymo sistemos pagrindiniai komponentai yra:",
+                "options": [
+                    "Termostatas, šildymo kilimėlis ir jutiklis",
+                    "Tik šildymo kabelis",
+                    "Tik termostatas"
+                ],
+                "correct": [
+                    0
+                ]
+            },
+            {
+                "question": "Ampermetras jungiamas į grandinę:",
+                "options": [
+                    "Lygiagrečiai",
+                    "Nuosekliai",
+                    "Per transformatorių"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Voltmetras jungiamas į grandinę:",
+                "options": [
+                    "Nuosekliai",
+                    "Lygiagrečiai",
+                    "Per saugiklį"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Izoliacijos varža matuojama:",
+                "options": [
+                    "Ommetru",
+                    "Megaommetru",
+                    "Liuksometru"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Prieš matuojant izoliacijos varžą, būtina:",
+                "options": [
+                    "Įjungti maitinimą",
+                    "Atjungti objektą nuo įtampos",
+                    "Įjungti visus jungiklius"
+                ],
+                "correct": [
+                    1
+                ]
+            },
+            {
+                "question": "Koks prietaisas naudojamas elektros energijos suvartojimui matuoti?",
+                "options": [
+                    "Vatmetras",
+                    "Elektros energijos skaitiklis",
+                    "Ampermetras"
+                ],
+                "correct": [
+                    1
+                ]
+            }
+        ]
+    }
+]

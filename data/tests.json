@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Elektros įrangos surinkėjo testas Nr. 1 – Elektrotechnikos pagrindai ir grandinės",
+    "timeLimit": 35,
+    "file": "testas1.json"
+  },
+  {
+    "title": "Elektros įrangos surinkėjo testas Nr. 2 – Elektrotechninės medžiagos ir elektronikos pagrindai",
+    "timeLimit": 35,
+    "file": "testas2.json"
+  },
+  {
+    "title": "Elektros įrangos surinkėjo testas Nr. 3 – Komutaciniai aparatai, schemos ir apsauga",
+    "timeLimit": 35,
+    "file": "testas3.json"
+  },
+  {
+    "title": "Elektros įrangos surinkėjo testas Nr. 4 – Montavimas, jutikliai, apšvietimas ir matavimai",
+    "timeLimit": 35,
+    "file": "testas4.json"
+  }
+]

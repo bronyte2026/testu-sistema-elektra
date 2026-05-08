@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panelė - Testų Valdymas</title>
+  <link rel="stylesheet" href="style.css">
+
+  <input type="file" id="imageUpload" accept="image/*" style="display:none;">
+
+  <style>
+  /* ================= LOGIN SCREEN ================= */
+  .login-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.85);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+  }
+
+  .login-box{
+    width:100%;
+    max-width:380px;
+    background:#1e2937;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(148,163,184,0.2);
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+  }
+
+  .login-box h2{
+    margin-bottom:10px;
+    color:#e2e8f0;
+  }
+
+  .login-box p{
+    color:#94a3b8;
+    font-size:14px;
+    margin-bottom:15px;
+  }
+
+  .login-box input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #475569;
+    background:#0f172a;
+    color:#e2e8f0;
+    outline:none;
+    margin-bottom:10px;
+  }
+
+  .login-box button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+  }
+
+  .login-box button:hover{
+    background:#2563eb;
+  }
+
+  /* ================= ADMIN PANELĖS STILIAI ==================== */
+  .admin-container {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 20px;
+    display:none;
+  }
+
+  .admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(148,163,184,0.2);
+  }
+
+  .test-item {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    padding: 22px 28px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+  }
+
+  .test-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.12);
+    border-color: #60a5fa;
+  }
+
+  /* Modalas */
+  .modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+  }
+
+  .modal-content {
+    background: #1e2937;
+    width: 95%;
+    max-width: 1100px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 24px;
+    border: 1px solid rgba(148,163,184,0.2);
+  }
+
+  /* Klausimo blokas */
+  .question-block {
+    background: #1e2937;
+    border: 2px solid #475569;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 20px;
+  }
+
+  .question-block input[type="text"] {
+    background: #334155;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+
+  .question-block input[type="text"]:focus {
+    border-color: #60a5fa;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+  }
+
+  #questionsContainer input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: #3b82f6;
+    cursor: pointer;
+  }
+
+  .question-block label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e2e8f0;
+    cursor: pointer;
+    font-size: 1.05rem;
+  }
+
+  .secondary-btn {
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 500;
+  }
+    /* ===== BACK BUTTON ===== */
+  .back-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #2c3e50;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.2s ease;
+    z-index: 10000;
+  }
+
+  .back-btn:hover {
+    background: #1a242f;
+    transform: translateY(-2px);
+  }
+
+</style>
+</head>
+<body>
+
+<a href="index.html" class="back-btn">Grįžti į testus</a>
+
+<!-- LOGIN -->
+<div class="login-overlay" id="loginScreen">
+  <div class="login-box">
+    <h2>🔐 Admin prisijungimas</h2>
+    <p>Įveskite slaptažodį</p>
+    <input type="password" id="passInput" placeholder="Slaptažodis">
+    <button onclick="login()">Prisijungti</button>
+    <p id="error" style="color:#f87171"></p>
+  </div>
+</div>
+
+<!-- ADMIN CONTENT -->
+<div class="admin-container" id="adminPanel">
+
+  <div class="admin-header">
+    <h1>🛠 Testų Administratorius</h1>
+    <button onclick="newTest()" class="primary-btn">+ Naujas Testas</button>
+  </div>
+
+  <div id="testListAdmin" class="test-list"></div>
+
+</div>
+
+<!-- Modalas -->
+<div id="testModal" class="modal">
+  <div class="modal-content">
+    <h2 id="modalTitle">Naujas Testas</h2>
+
+    <label>Testo pavadinimas:</label>
+    <input type="text" id="testTitleInput" style="width:100%; padding:12px; margin:8px 0 20px 0; border-radius:8px;">
+
+    <label>Laikas (minutėmis):</label>
+    <input type="number" id="timeLimitInput" value="30" style="width:100%; padding:12px; margin:8px 0 20px 0; border-radius:8px;">
+
+    <hr>
+    <h3>Klausimai</h3>
+    <div id="questionsContainer"></div>
+
+    <button onclick="addNewQuestion()" class="secondary-btn">+ Pridėti klausimą</button>
+    <br><br>
+
+    <button onclick="saveTestToServer()" class="primary-btn">💾 Išsaugoti</button>
+    <button onclick="closeModal()" class="secondary-btn">Atšaukti</button>
+  </div>
+</div>
+
+<script src="admin-script.js"></script>
+
+<script>
+const ADMIN_PASSWORD = "bronyte";
+
+function login(){
+  const val = document.getElementById("passInput").value;
+  const err = document.getElementById("error");
+
+  if(val === ADMIN_PASSWORD){
+    document.getElementById("loginScreen").style.display = "none";
+    document.getElementById("adminPanel").style.display = "block";
+  } else {
+    err.textContent = "Neteisingas slaptažodis!";
+  }
+}
+
+window.addEventListener("keydown", e => {
+  if(e.key === "Enter") login();
+});
+</script>
+
+</body>
+</html>

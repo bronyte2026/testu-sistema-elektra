@@ -1,0 +1,271 @@
+{
+  "title": "Elektros įrangos surinkėjo testas Nr. 1 – Elektrotechnikos pagrindai ir grandinės",
+  "timeLimit": 35,
+  "questions": [
+    {
+      "question": "Elektros srove vadinamas:",
+      "options": [
+        "Chaotiškas elektringųjų dalelių judėjimas",
+        "Kryptingas laisvųjų elektringųjų dalelių judėjimas",
+        "Tik elektronų judėjimas laidininke"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Elektros srovė gali tekėti tik:",
+      "options": [
+        "Atvira grandine",
+        "Uždara grandine",
+        "Bet kokia grandine"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Jeigu srovės kryptis ir stipris per tam tikrą laiką nesikeičia, tai yra:",
+      "options": [
+        "Kintamoji srovė",
+        "Nuolatinė srovė",
+        "Pulsuojanti srovė"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Srovės stiprio matavimo vienetas yra:",
+      "options": [
+        "Voltas (V)",
+        "Amperas (A)",
+        "Omas (Ω)"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Elementariąją elektrinę grandinę sudaro:",
+      "options": [
+        "Tik energijos šaltinis ir imtuvas",
+        "Elektros energijos šaltinis, imtuvas ir juos jungiantys laidai",
+        "Tik laidai ir jungiklis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Fizikinis dydis, apibūdinantis laidininko pasipriešinimą elektros srovės tekėjimui, vadinamas:",
+      "options": [
+        "Elektriniu laidumu",
+        "Elektrine varža",
+        "Talpa"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Omo dėsnis grandinės daliai rašomas taip:",
+      "options": [
+        "U = I / R",
+        "I = U / R",
+        "R = U × I"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Laido varža priklauso nuo:",
+      "options": [
+        "Tik laido ilgio",
+        "Laido skerspjūvio, medžiagos ir ilgio",
+        "Tik medžiagos, iš kurios pagamintas laidas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kai laidas įšyla, jo varža:",
+      "options": [
+        "Mažėja",
+        "Didėja",
+        "Nesikeičia"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Nuosekliuoju jungimu vadinamas toks jungimas, kai grandinės elementai jungiami:",
+      "options": [
+        "Vienu metu prie tų pačių taškų",
+        "Paeiliui, vienas po kito",
+        "Tik per saugiklius"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Lygiagrečiuoju jungimu vadinamas toks jungimas, kai:",
+      "options": [
+        "Visi elementai jungiami paeiliui",
+        "Visų laidininkų vieni galai sujungti viename taške, kiti – kitame",
+        "Naudojami tik vieno tipo laidai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Dažniausiai visi imtuvai buitiniuose tinkluose jungiami:",
+      "options": [
+        "Nuosekliai",
+        "Lygiagrečiai",
+        "Mišriai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Energijos tvermės dėsnis teigia, kad energija:",
+      "options": [
+        "Gali būti sukurta",
+        "Gali būti sunaikinta",
+        "Negali būti nei sukurta, nei prarasta, ji tik virsta iš vienos rūšies į kitą"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Koks yra nuosekliai sujungtų imtuvų ekvivalentinės varžos apskaičiavimo būdas?",
+      "options": [
+        "Re = R1 × R2 × ... × Rn",
+        "Re = R1 + R2 + ... + Rn",
+        "1/Re = 1/R1 + 1/R2 + ... + 1/Rn"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Nuosekliai sujungtoje grandinėje įtampa pasiskirsto:",
+      "options": [
+        "Vienodai tarp visų imtuvų",
+        "Proporcingai jų elektrinei varžai",
+        "Atvirkščiai proporcingai varžai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kuriame paveikslėlyje pavaizduota elektros grandinė su 30 Ω rezistoriumi?",
+      "image": "images/0.png",
+      "options": [
+        "1 pav.",
+        "2 pav.",
+        "3 pav."
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Apskaičiuokite šaltinio įtampą, jei per 30 Ω rezistorių teka 0,80 A srovė (pagal Omo dėsnį):",
+      "image": "images/2.png",
+      "options": [
+        "12 V",
+        "24 V",
+        "30 V"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kaip pakis srovė grandinėje, jei 30 Ω rezistorių pakeisime 420 Ω rezistoriumi?",
+      "image": "images/1.png",
+      "options": [
+        "Srovė padidės",
+        "Srovė sumažės",
+        "Srovė nepasikeis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Remdamiesi pav. pateikta grandine (R1=20 Ω, R2=50 Ω, R3=100 Ω, U=10 V) Re=R1+R2+R3=20+50+100=170 Ω, nustatykite srovės stiprį grandinėje:",
+      "image": "images/3.png",
+      "options": [
+        "0,059 A",
+        "0,170 A",
+        "0,588 A"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kaip atpažinti nuosekliai sujungtus grandinės elementus?",
+      "options": [
+        "Grandinė turi daug atšakų",
+        "Elementai jungiami paeiliui, vienas po kito, grandinė neturi atšakų",
+        "Visi elementai jungiami prie vieno taško"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "12 V nuolatinė įtampa prijungta prie rezistoriaus, teka 0,2 A srovė. Kokia rezistoriaus varža?",
+      "options": [
+        "2,4 Ω",
+        "60 Ω",
+        "6 Ω"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Jeigu įtampą padidiname 2 kartus ir varžą sumažiname 2 kartus, srovės stipris padidėja:",
+      "options": [
+        "2 kartus",
+        "4 kartus",
+        "Nepakinta"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kaip jungiamas ampermetras į grandinę?",
+      "options": [
+        "Lygiagrečiai apkrovai",
+        "Nuosekliai su apkrova",
+        "Nesvarbu kaip"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kaip jungiamas voltmetras į grandinę?",
+      "options": [
+        "Nuosekliai",
+        "Lygiagrečiai",
+        "Per rezistorių"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Varžai matuoti grandinėje maitinimas turi būti:",
+      "options": [
+        "Įjungtas",
+        "Atjungtas",
+        "Nesvarbu"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Žemos įtampos elektros įrenginiai nuo trumpojo jungimo ir perkrovos dažniausiai apsaugomi:",
+      "options": [
+        "Tirpiaisiais saugikliais",
+        "Automatiniais jungikliais",
+        "Tik relėmis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Pagrindinis parametras, lemiantis laido gyslos skerspjūvio pasirinkimą yra:",
+      "options": [
+        "Laido kaina",
+        "Leistinoji srovė",
+        "Laido ilgis"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Apsauginio įžeminimo laidininkai (PE) žymimi spalva:",
+      "options": [
+        "Mėlyna",
+        "Ruda",
+        "Geltona-žalia"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Izoliacijos varža matuojama prietaisu:",
+      "options": [
+        "Ampermetru",
+        "Megaommetru",
+        "Voltmetru"
+      ],
+      "correct": [1]
+    }
+  ]
+}
